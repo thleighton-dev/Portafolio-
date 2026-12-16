@@ -111,6 +111,40 @@ h1 {
   text-decoration: none;
 }
 
+.link-arrow {
+  position: relative;
+  display: inline-block;
+  flex: none;
+  width: .78em;
+  height: .78em;
+  margin-inline-start: .12em;
+  vertical-align: -.02em;
+}
+
+.link-arrow::before, .link-arrow::after {
+  position: absolute;
+  display: block;
+  content: "";
+}
+
+.link-arrow::before {
+  top: 0;
+  right: 0;
+  width: .52em;
+  height: .52em;
+  border-top: 1.5px solid currentColor;
+  border-right: 1.5px solid currentColor;
+}
+
+.link-arrow::after {
+  top: .32em;
+  left: -.09em;
+  width: .97em;
+  height: 1.5px;
+  background: currentColor;
+  transform: rotate(-45deg);
+}
+
 .button-dark { background: var(--dark); color: var(--white); }
 .button-dark:hover { background: #344a45; }
 .button-light { border-color: #87958b; }
