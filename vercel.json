@@ -1,7 +1,0 @@
-{
-  "redirects": [
-    { "source": "/proyectos/aliwen-turismo/:rest*", "destination": "/#aliwen", "permanent": false },
-    { "source": "/proyectos/pci-ingenieria/:rest*", "destination": "/#pci", "permanent": false },
-    { "source": "/proyectos/licing/:rest*", "destination": "/demo/licing/", "permanent": false }
-  ]
-}
