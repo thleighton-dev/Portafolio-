@@ -1,15 +1,13 @@
-# Portafolio profesional — Thomas Leighton
+# Portafolio profesional de Thomas Leighton
 
-Sitio estático responsivo en HTML y CSS. Presenta proyectos de ingeniería en informática: Aliwen Turismo, PCI Ingeniería y LICING.
+Sitio estático de HTML y CSS. Presenta Aliwen Turismo, LICING y PCI Ingeniería, con detalles de participación, tecnologías y contacto profesional.
 
 ## Desarrollo local
 
-Abrir `index.html` en un navegador. No requiere dependencias ni compilación.
+Ejecutar `python3 -m http.server 8000` desde la raíz del repositorio y abrir `http://localhost:8000`.
 
-## Despliegue en Cloudflare Pages
+## Despliegue en Vercel
 
-Conectar este repositorio desde Workers & Pages, seleccionar Pages y la rama `main`. Framework: None; comando de compilación: vacío; directorio de salida: `.` (raíz). Autorizar únicamente este repositorio. Los commits en main actualizarán el sitio automáticamente.
+Importar el repositorio al equipo de Vercel que aloja el portafolio y seleccionar la rama `main` como fuente de producción. Usar el preset **Other**, con el directorio raíz del repositorio y sin comando de compilación.
 
-## Confidencialidad
-
-El repositorio contiene exclusivamente el código del portafolio, no el código fuente ni credenciales de los proyectos de clientes. Las descripciones deben revisarse antes de publicar información adicional.
+Las capturas y el PDF se sirven desde el propio sitio. El código de los proyectos de clientes se mantiene en sus repositorios.
