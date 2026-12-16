@@ -12,7 +12,7 @@ Egresado de Ingeniería en Informática de Duoc UC. Trabajo en desarrollo full s
 | **LICING** | Preselección de oportunidades de Mercado Público y revisión de requisitos para el Hotel Plaza San Francisco. | [Leer la ficha](./proyectos/licing/README.md) | [Ver caso](https://thomas-leighton.vercel.app/proyectos/licing/) |
 | **PCI Ingeniería** | Sitio corporativo responsivo, autenticación y prototipo de gestión de licitaciones. | [Leer la ficha](./proyectos/pci-ingenieria/README.md) | [Ver caso](https://thomas-leighton.vercel.app/proyectos/pci-ingenieria/) |
 
-Cada ficha incluye el contexto, mi participación, las tecnologías y capturas del proyecto. El código de las aplicaciones se aloja en sus repositorios privados.
+Cada ficha incluye el contexto, mi participación, las tecnologías y capturas del proyecto. Los archivos HTML y CSS de este repositorio corresponden al sitio del portafolio.
 
 ## Desarrollo del portafolio
 
