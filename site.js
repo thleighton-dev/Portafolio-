@@ -1,49 +1,35 @@
 (() => {
   const root = document.documentElement;
-  const systemTheme = matchMedia("(prefers-color-scheme: dark)");
   const storageKey = "portfolio-color-mode";
-  let preference;
+  let theme = "dark";
 
   try {
-    const saved = localStorage.getItem(storageKey);
-    if (saved === "light" || saved === "dark") preference = saved;
+    if (localStorage.getItem(storageKey) === "light") theme = "light";
   } catch {
-    // The current page can still change theme when storage is unavailable.
+    // The theme still works in browsers that restrict storage.
   }
-
-  const applyTheme = () => {
-    root.dataset.theme = preference ?? (systemTheme.matches ? "dark" : "light");
-  };
-
-  applyTheme();
+  root.dataset.theme = theme;
 
   document.addEventListener("DOMContentLoaded", () => {
     const toggle = document.querySelector(".theme-toggle");
     if (!toggle) return;
 
     const syncButton = () => {
-      const dark = root.dataset.theme === "dark";
-      toggle.setAttribute("aria-pressed", String(dark));
-      toggle.querySelector(".theme-label").textContent = dark ? "Claro" : "Oscuro";
-      toggle.title = dark ? "Cambiar a tema claro" : "Cambiar a tema oscuro";
+      const isDark = theme === "dark";
+      toggle.setAttribute("aria-pressed", String(isDark));
+      toggle.querySelector(".theme-label").textContent = isDark ? "Claro" : "Oscuro";
+      toggle.title = isDark ? "Activar modo claro" : "Activar modo oscuro";
     };
 
     toggle.addEventListener("click", () => {
-      preference = root.dataset.theme === "dark" ? "light" : "dark";
+      theme = theme === "dark" ? "light" : "dark";
+      root.dataset.theme = theme;
       try {
-        localStorage.setItem(storageKey, preference);
+        localStorage.setItem(storageKey, theme);
       } catch {
         // The choice still applies to the current page.
       }
-      applyTheme();
       syncButton();
-    });
-
-    systemTheme.addEventListener("change", () => {
-      if (!preference) {
-        applyTheme();
-        syncButton();
-      }
     });
 
     syncButton();
