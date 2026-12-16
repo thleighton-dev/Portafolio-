@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f4ec">
+  <meta name="description" content="Plataforma web para reservar experiencias en el Cajón del Maipo, pagar en línea y gestionar las reservas desde un panel administrativo.">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="es_CL">
+  <meta property="og:title" content="Aliwen Turismo | Thomas Leighton">
+  <meta property="og:description" content="Plataforma web para reservar experiencias en el Cajón del Maipo, pagar en línea y gestionar las reservas desde un panel administrativo.">
+  <meta property="og:url" content="https://thomas-leighton.vercel.app/proyectos/aliwen-turismo/">
+  <meta property="og:image" content="https://thomas-leighton.vercel.app/assets/aliwen.webp">
+  <meta property="og:image:alt" content="Portada de Aliwen Turismo con una vista de la cordillera y acceso a las reservas.">
+  <link rel="canonical" href="https://thomas-leighton.vercel.app/proyectos/aliwen-turismo/">
+  <link rel="stylesheet" href="../../styles.css">
+  <title>Aliwen Turismo | Thomas Leighton</title>
+</head>
+<body class="case-page theme-aliwen-turismo">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header" id="inicio">
+    <nav class="wrap nav" aria-label="Navegación principal">
+      <a class="wordmark" href="../../">Thomas Leighton<span>.</span></a>
+      <div class="nav-links">
+        <a href="../../#proyectos">Proyectos</a>
+        <a href="../../#perfil">Perfil</a>
+        <a href="../../#contacto">Contacto</a>
+      </div>
+      <a class="nav-cv" href="../../CV-Thomas-Leighton.pdf">CV en PDF <span aria-hidden="true">↓</span></a>
+    </nav>
+  </header>
+  <main id="contenido">
+    <header class="wrap case-hero">
+      <a class="case-back" href="../../#proyectos"><span aria-hidden="true">←</span> Todos los proyectos</a>
+      <p class="eyebrow">Proyecto comercial</p>
+      <h1>Aliwen Turismo</h1>
+      <p class="case-deck">Reservas y pagos para turismo de aventura</p>
+      <p class="case-intro">Plataforma web para reservar experiencias en el Cajón del Maipo, pagar en línea y gestionar las reservas desde un panel administrativo.</p>
+      <div class="actions">
+        <a class="button button-dark" href="#capturas">Ver capturas <span aria-hidden="true">↓</span></a>
+        <a class="button button-light" href="https://github.com/thleighton-dev/Portafolio-/blob/main/proyectos/aliwen-turismo/README.md">Ficha en GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+
+    <div class="wrap">
+      <figure class="case-cover" id="capturas">
+        <a class="case-image" href="../../assets/aliwen.webp" aria-label="Ampliar la captura de Aliwen Turismo">
+          <img src="../../assets/aliwen.webp" width="1280" height="750" alt="Portada de Aliwen Turismo con una vista de la cordillera y acceso a las reservas." decoding="async">
+        </a>
+        <figcaption>Portada del sitio y acceso al flujo de reservas.</figcaption>
+      </figure>
+
+      <section class="case-overview" aria-labelledby="encargo">
+        <div>
+          <h2 id="encargo">El encargo</h2>
+          <p>Aliwen Turismo necesitaba reunir en una misma plataforma la consulta de disponibilidad, la reserva de tours y el pago. El equipo de operación necesitaba ver el estado de cada reserva y gestionar los cupos.</p>
+          <h3>Tecnologías</h3>
+          <ul class="tags" aria-label="Tecnologías del proyecto"><li>React</li><li>Node.js</li><li>Express</li><li>Supabase</li><li>PostgreSQL</li><li>API TUU</li></ul>
+        </div>
+        <div class="case-role">
+          <h2>Mi aporte</h2>
+          <ul class="role-list">
+              <li>Desarrollé junto al equipo el flujo de disponibilidad, reservas y abonos.</li>
+              <li>Colaboré en la integración de TUU para gestionar los pagos en línea.</li>
+              <li>Trabajé en el panel administrativo y la exportación de registros de reservas.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="case-process" aria-labelledby="flujo">
+        <h2 id="flujo">De la reserva a la confirmación</h2>
+        <ol class="process-list">
+          <li><strong>Elegir una experiencia</strong><p>El visitante consulta fechas y cupos antes de reservar.</p></li>
+          <li><strong>Confirmar el pago</strong><p>La reserva se mantiene pendiente durante el pago y se confirma al registrarlo. El flujo admite abonos y pago total.</p></li>
+          <li><strong>Gestionar la operación</strong><p>El equipo administra disponibilidad y estados, y exporta las reservas desde el panel.</p></li>
+        </ol>
+      </section>
+
+      <section class="case-evidence" aria-labelledby="capturas-title">
+        <div class="evidence-text">
+          <h2 id="capturas-title">Consultas sobre reservas</h2>
+          <p>Este formulario reúne los datos de la experiencia, la fecha y el tamaño del grupo para que el equipo pueda responder la consulta.</p>
+        </div>
+        <figure>
+          <a href="../../assets/aliwen-formulario.webp" class="case-image" aria-label="Ampliar la captura de Consultas sobre reservas">
+            <img src="../../assets/aliwen-formulario.webp" width="713" height="662" alt="Formulario de consulta para reservas con campos de contacto, tour, fecha y número de personas." loading="lazy" decoding="async">
+          </a>
+          <figcaption>Formulario de contacto para consultas sobre reservas.</figcaption>
+        </figure>
+      </section>
+
+      <section class="case-result" aria-labelledby="resultado">
+        <h2 id="resultado">Resultado</h2>
+        <p>La plataforma se desplegó en producción con cPanel y Passenger para concentrar reservas, disponibilidad y seguimiento de pagos.</p>
+      </section>
+
+      <nav class="case-pagination" aria-label="Otros proyectos">
+        <a class="case-back" href="../../#proyectos"><span aria-hidden="true">←</span> Todos los proyectos</a>
+        <a class="next-case" href="../licing/">
+          <span>Siguiente proyecto</span>
+          <strong>LICING <span aria-hidden="true">↗</span></strong>
+        </a>
+      </nav>
+    </div>
+  </main>
+  <footer class="wrap footer">
+    <span>Thomas Leighton</span>
+    <a href="../../#contacto">Contacto</a>
+  </footer>
+</body>
+</html>

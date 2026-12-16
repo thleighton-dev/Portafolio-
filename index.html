@@ -5,6 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Portafolio de Thomas Leighton, egresado de Ingeniería en Informática. Desarrollo full stack, integración de APIs y bases de datos.">
   <meta name="theme-color" content="#f5f4ec">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CL">
+  <meta property="og:title" content="Thomas Leighton | Desarrollo de software">
+  <meta property="og:description" content="Casos de estudio de Aliwen Turismo, LICING y PCI Ingeniería.">
+  <meta property="og:image" content="https://thomas-leighton.vercel.app/assets/aliwen.webp">
+  <link rel="canonical" href="https://thomas-leighton.vercel.app/">
   <title>Thomas Leighton | Desarrollo de software</title>
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -37,65 +43,62 @@
 
     <section class="work" id="proyectos" aria-labelledby="work-title">
       <div class="wrap">
-        <h2 id="work-title">Proyectos</h2>
+        <header class="work-heading">
+          <h2 id="work-title">Proyectos</h2>
+          <a class="text-link" href="https://github.com/thleighton-dev/Portafolio-#proyectos">Proyectos en GitHub <span aria-hidden="true">↗</span></a>
+        </header>
         <div class="project-grid">
-          <article class="project-card featured">
+          <article class="project-card featured theme-aliwen-turismo">
             <div class="project-body">
               <p class="eyebrow">Proyecto comercial</p>
-              <h3>Aliwen Turismo</h3>
-              <p>Plataforma para gestionar reservas, disponibilidad y pagos en línea de una empresa de turismo del Cajón del Maipo.</p>
+              <h3><a href="proyectos/aliwen-turismo/">Aliwen Turismo</a></h3>
+              <p class="project-lead">Reservas, disponibilidad y pagos en línea para una empresa de turismo del Cajón del Maipo.</p>
+              <p class="project-role"><strong>Mi aporte</strong> Flujo de reservas, integración con TUU y panel administrativo.</p>
               <ul class="tags" aria-label="Tecnologías de Aliwen Turismo">
-                <li>React</li><li>Node.js</li><li>Supabase</li><li>API TUU</li>
+                <li>React</li><li>Node.js</li><li>Supabase</li><li>TUU</li>
               </ul>
-              <details>
-                <summary>Ver mi participación</summary>
-                <p>Desarrollé junto al equipo el flujo de reservas y abonos, la integración de pagos con TUU y el panel para gestionar y exportar reservas. La solución se desplegó con cPanel y Passenger.</p>
-              </details>
+              <a class="button button-accent case-link" href="proyectos/aliwen-turismo/" aria-label="Ver caso de Aliwen Turismo">Ver caso <span aria-hidden="true">↗</span></a>
             </div>
             <figure class="project-visual">
-              <a href="assets/aliwen.webp" aria-label="Ampliar captura de la portada de Aliwen Turismo">
-                <img src="assets/aliwen.webp" width="1280" height="750" alt="Portada de Aliwen Turismo con la navegación de experiencias y reservas." loading="eager" decoding="async">
+              <a href="proyectos/aliwen-turismo/" aria-label="Abrir el caso de Aliwen Turismo">
+                <img src="assets/aliwen.webp" width="1280" height="750" alt="Portada de Aliwen Turismo con una vista de la cordillera y acceso a las reservas." decoding="async">
               </a>
             </figure>
           </article>
 
-          <article class="project-card">
+          <article class="project-card theme-licing">
             <figure class="project-visual">
-              <a href="assets/licing.webp" aria-label="Ampliar captura de la pantalla de licitaciones de LICING">
-                <img src="assets/licing.webp" width="1280" height="720" alt="Pantalla de LICING con indicadores de licitaciones y criterios de preselección." loading="lazy" decoding="async">
+              <a href="proyectos/licing/" aria-label="Abrir el caso de LICING">
+                <img src="assets/licing.webp" width="1280" height="720" alt="Panel de licitaciones de LICING con indicadores y criterios de preselección." loading="lazy" decoding="async">
               </a>
             </figure>
             <div class="project-body">
-              <p class="eyebrow">Proyecto Capstone · Hotel Plaza San Francisco</p>
-              <h3>LICING</h3>
-              <p>Plataforma que filtra licitaciones y compras ágiles de Mercado Público y resume las bases para facilitar la evaluación de oportunidades.</p>
+              <p class="eyebrow">Capstone · Hotel Plaza San Francisco</p>
+              <h3><a href="proyectos/licing/">LICING</a></h3>
+              <p class="project-lead">Preselección de licitaciones y compras ágiles de Mercado Público, con resúmenes de bases mediante IA.</p>
+              <p class="project-role"><strong>Mi aporte</strong> Preselección, integración con Gemini, pruebas y documentación.</p>
               <ul class="tags" aria-label="Tecnologías de LICING">
                 <li>React</li><li>FastAPI</li><li>PostgreSQL</li><li>Gemini</li>
               </ul>
-              <details>
-                <summary>Ver mi participación</summary>
-                <p>Colaboré en el desarrollo, las pruebas y la documentación de la plataforma. El proyecto incorporó APIs de Mercado Público e IA generativa para resumir bases y extraer requisitos.</p>
-              </details>
+              <a class="button button-light case-link" href="proyectos/licing/" aria-label="Ver caso de LICING">Ver caso <span aria-hidden="true">↗</span></a>
             </div>
           </article>
 
-          <article class="project-card">
+          <article class="project-card theme-pci-ingenieria">
             <figure class="project-visual">
-              <a href="assets/pci.webp" aria-label="Ampliar captura de la portada de PCI Ingeniería">
-                <img src="assets/pci.webp" width="1280" height="707" alt="Portada del sitio corporativo de PCI Ingeniería con una ilustración de redes contra incendios." loading="lazy" decoding="async">
+              <a href="proyectos/pci-ingenieria/" aria-label="Abrir el caso de PCI Ingeniería">
+                <img src="assets/pci.webp" width="1280" height="707" alt="Portada de PCI Ingeniería con una ilustración de una red contra incendios." loading="lazy" decoding="async">
               </a>
             </figure>
             <div class="project-body">
               <p class="eyebrow">Proyecto empresarial</p>
-              <h3>PCI Ingeniería</h3>
-              <p>Sitio corporativo para una empresa de sistemas contra incendios, con autenticación y un prototipo de gestión de licitaciones.</p>
+              <h3><a href="proyectos/pci-ingenieria/">PCI Ingeniería</a></h3>
+              <p class="project-lead">Sitio corporativo para una empresa de redes contra incendios, con un portal autenticado y un prototipo de licitaciones.</p>
+              <p class="project-role"><strong>Mi aporte</strong> Sitio responsivo, autenticación y despliegue en Vercel.</p>
               <ul class="tags" aria-label="Tecnologías de PCI Ingeniería">
-                <li>React</li><li>Vite</li><li>GitHub</li><li>Vercel</li>
+                <li>React</li><li>Vite</li><li>Supabase</li><li>Vercel</li>
               </ul>
-              <details>
-                <summary>Ver mi participación</summary>
-                <p>Implementé interfaces adaptables, integré la autenticación y participé en las pruebas y el despliegue de la aplicación en Vercel.</p>
-              </details>
+              <a class="button button-light case-link" href="proyectos/pci-ingenieria/" aria-label="Ver caso de PCI Ingeniería">Ver caso <span aria-hidden="true">↗</span></a>
             </div>
           </article>
         </div>
